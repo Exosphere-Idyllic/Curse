@@ -1,0 +1,12 @@
+.main-content {
+  padding: 40px;
+  min-height: calc(100vh - 80px);
+  background-color: #1a1d24; /* Darker background to contrast with cards */
+}
+
+.cards-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+}

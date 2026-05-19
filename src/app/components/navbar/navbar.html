@@ -1,1 +1,29 @@
-<p>navbar works!</p>
+<nav class="navbar">
+  <div class="navbar-brand">
+    <svg class="sakura-logo" viewBox="0 0 24 24" width="36" height="36" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- Sakura petals -->
+      <path d="M12 2c1.5 3 4 5 7 5-1.5 2-1 4.5 1 6.5-2.5.5-4.5 2.5-4.5 5.5-2-2-5-2-7 0 0-3-2-5-4.5-5.5 2-2 2.5-4.5 1-6.5 3 0 5.5-2 7-5z" fill="url(#sakura-gradient)"/>
+      <circle cx="12" cy="12" r="2" fill="#fff" opacity="0.6"/>
+      <defs>
+        <linearGradient id="sakura-gradient" x1="2" y1="2" x2="22" y2="22" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#ff9a9e" />
+          <stop offset="1" stop-color="#fecfef" />
+        </linearGradient>
+      </defs>
+    </svg>
+    <span class="navbar-title">Curse</span>
+  </div>
+
+  <div class="navbar-actions">
+    <button class="btn-random" (click)="openRandomProfile()">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M16 3h5v5"></path>
+        <path d="M4 20L21 3"></path>
+        <path d="M21 16v5h-5"></path>
+        <path d="M15 15l6 6"></path>
+        <path d="M4 4l5 5"></path>
+      </svg>
+      Aleatorio
+    </button>
+  </div>
+</nav>
