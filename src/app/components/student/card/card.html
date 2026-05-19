@@ -1,0 +1,18 @@
+<div class="student-card" (click)="openProfile()">
+  <div class="student-card-header">
+    <img [src]="studentImage" alt="Student Thumbnail" class="student-thumbnail">
+  </div>
+  <div class="student-card-body">
+    <h3>{{ studentName }}</h3>
+    <p>{{ studentCourse }}</p>
+  </div>
+</div>
+
+<app-profile 
+  [isOpen]="isProfileOpen" 
+  [name]="studentName" 
+  [idNumber]="studentId" 
+  [courseCode]="studentCourse" 
+  [imageUrl]="studentImage"
+  (close)="closeProfile()">
+</app-profile>

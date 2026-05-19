@@ -1,0 +1,48 @@
+.student-card {
+  width: 200px;
+  background-color: #2f3542;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  font-family: 'Inter', 'Roboto', sans-serif;
+  color: white;
+}
+
+.student-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.student-card-header {
+  height: 80px;
+  background: linear-gradient(135deg, #ff6b81, #ff6348);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.student-thumbnail {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 2px solid #2f3542;
+  object-fit: cover;
+}
+
+.student-card-body {
+  padding: 12px;
+  text-align: center;
+}
+
+.student-card-body h3 {
+  margin: 0 0 4px 0;
+  font-size: 1rem;
+}
+
+.student-card-body p {
+  margin: 0;
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.6);
+}
