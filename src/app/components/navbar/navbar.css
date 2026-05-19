@@ -32,6 +32,7 @@
   font-weight: 700;
   background: linear-gradient(135deg, #ff6b81, #ff6348);
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
   letter-spacing: 1px;
 }
